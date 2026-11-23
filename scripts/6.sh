@@ -1,9 +1,10 @@
 git config --global user.name "Your Name"
 git config --global user.email "your_email@example.com"
+git config --global init.defaultBranch main
 git config --list
 
-mkdir my-first-repo-0426
-cd my-first-repo-0426
+mkdir my-first-repo-lesson6
+cd my-first-repo-lesson6
 git init
 
 # Create first file
