@@ -36,7 +36,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/<USERNAME>/devops-lesson8-argocd.git
-    path: mychart
+    path: ex2/mychart
     targetRevision: HEAD
     helm:
       valueFiles:
