@@ -25,7 +25,7 @@ https://github.com/EliMutchnik/devops-experts/tree/main/argocd/ex1/svc.yaml
 
 ############ Ex2 ############
 # Deploying Helm chart via ArgoCD
-# Create and commit new helm chart (mychart) in the repo root
+# Create and commit new helm chart (mychart) in the repo root: helm create mychart
 
 # Create ArgoCD application
 apiVersion: argoproj.io/v1alpha1
