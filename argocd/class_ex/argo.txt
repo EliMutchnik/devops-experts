@@ -18,3 +18,8 @@ spec:
       selfHeal: true
     syncOptions:
     - CreateNamespace=true
+
+
+======
+
+kubectl port-forward -n student-apps svc/my-website-service 8081:80
